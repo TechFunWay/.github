@@ -47,14 +47,15 @@
   <a href="https://github.com/TechFunWay/rental"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-rental.png" width="64" alt="租房管理" title="租房管理 v0.7.1"></a>
   <a href="https://github.com/TechFunWay/contract"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-contract.png" width="64" alt="合同管家" title="合同管家 v0.2.2"></a>
   <a href="https://github.com/TechFunWay/collect"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-collect.png" width="64" alt="搜集通" title="搜集通 v0.1.0"></a>
-  <a href="https://techfunway.wycto.cn/fnapp/dsh-nas"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-dsh-nas.png" width="64" alt="DSH NAS" title="DSH NAS 飞牛 v0.1.7（暂无发行版）"></a>
   <a href="https://github.com/TechFunWay/medcare"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-medcare.png" width="64" alt="用药管理" title="用药管理 v0.2.0"></a>
+  <a href="https://techfunway.wycto.cn/fnapp/dsh-nas"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/icon-dsh-nas.png" width="64" alt="DSH NAS" title="DSH NAS 飞牛 v0.1.7（暂无发行版）"></a>
 </p>
 
 ## 应用矩阵
 
 > 版本号**一律以 GitHub 发行版（Releases）为准**，徽章可点，直达该发行版页面。
 > 数据核对于 **2026-11-21**，各应用发版后请同步更新本表（见文末「版本维护」）。
+> 本页各处应用清单（图标墙、下表、已发布情况、界面预览）一律按各应用**默认端口**升序排列：`8901`–`8913`，DSH NAS 用家族外的 `9001`。
 
 | 应用 | 说明 | 技术栈 | 当前版本 | 获取 |
 |---|---|---|---|---|
@@ -69,8 +70,8 @@
 | [**工记**](https://github.com/TechFunWay/worklog) | 记工记账：按天／按时／计件记工，班组协作、考勤日历、借支结算与工资条导出 | Go + Vue 3 | [![版本 v0.4.1](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.4.1-2ea44f)](https://github.com/TechFunWay/worklog/releases/tag/v0.4.1) | [Releases](https://github.com/TechFunWay/worklog/releases) · [Docker](https://hub.docker.com/r/techfunways/worklog) |
 | [**租房管理**](https://github.com/TechFunWay/rental) | 房源、租约到期提醒、月度抄表账单、收款跟踪与收费单据 | Go + Vue 3 | [![版本 v0.7.1 预发布](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.7.1%20%E9%A2%84%E5%8F%91%E5%B8%83-eac308)](https://github.com/TechFunWay/rental/releases/tag/v0.7.1) | [Releases](https://github.com/TechFunWay/rental/releases) · [Docker](https://hub.docker.com/r/techfunways/rental) |
 | [**合同管家**](https://github.com/TechFunWay/contract) | 自定义模板生成合同，占位符代入，打印导出 PDF | Go + Vue 3 | [![版本 v0.2.2](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.2.2-2ea44f)](https://github.com/TechFunWay/contract/releases/tag/v0.2.2) | [Releases](https://github.com/TechFunWay/contract/releases) · [Docker](https://hub.docker.com/r/techfunways/contract) |
-| [**用药管理**](https://github.com/TechFunWay/medcare) | 家庭协作用药本：药品批次库存、用药计划与打卡、处方 AI 识别、多渠道提醒与依从性统计 | Go + Vue 3 | [![版本 v0.2.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.2.0-2ea44f)](https://github.com/TechFunWay/medcare/releases/tag/v0.2.0) | [Releases](https://github.com/TechFunWay/medcare/releases) · 飞牛 `fpk` |
 | [**搜集通**](https://github.com/TechFunWay/collect) | 表单搜集与汇总：设计表单发链接、免登录填写带附件、判重控制、审核流转与批量操作、自动备份邮件 | Go + Vue 3 | [![版本 v0.1.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.1.0-2ea44f)](https://github.com/TechFunWay/collect/releases/tag/v0.1.0) | [Releases](https://github.com/TechFunWay/collect/releases) · 飞牛 `fpk` |
+| [**用药管理**](https://github.com/TechFunWay/medcare) | 家庭协作用药本：药品批次库存、用药计划与打卡、处方 AI 识别、多渠道提醒与依从性统计 | Go + Vue 3 | [![版本 v0.2.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.2.0-2ea44f)](https://github.com/TechFunWay/medcare/releases/tag/v0.2.0) | [Releases](https://github.com/TechFunWay/medcare/releases) · 飞牛 `fpk` |
 | **DSH NAS** | DeepSeek dsh 网页版启动器，安装包内置 Node 运行时 | Go + Vue 3 | ![发行版暂未发布](https://img.shields.io/badge/%E5%8F%91%E8%A1%8C%E7%89%88-%E6%9A%82%E6%9C%AA%E5%8F%91%E5%B8%83-959da5) | [应用介绍](https://techfunway.wycto.cn/fnapp/dsh-nas) · 飞牛 `fpk` v0.1.7 |
 
 **版本维护**：版本列取的是该应用在本组织 GitHub 上**最新发行版的 tag**，
@@ -87,19 +88,19 @@
 
 <table>
   <tr>
-    <td width="50%"><b>账单</b> —— 多人共享记账与分摊结算<br /><a href="https://github.com/TechFunWay/bill"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-bill.jpg" alt="账单" /></a></td>
     <td width="50%"><b>网址收藏夹</b> —— 自托管书签与死链清理<br /><a href="https://github.com/TechFunWay/bookmarks"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-bookmarks.jpg" alt="网址收藏夹" /></a></td>
-  </tr>
-  <tr>
     <td width="50%"><b>彩彩助手</b> —— 购彩记录与中奖统计<br /><a href="https://github.com/TechFunWay/lottery"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-lottery.png" alt="彩彩助手" /></a></td>
+  </tr>
+  <tr>
     <td width="50%"><b>SQLite 管理工具</b> —— 浏览器里管理数据库<br /><a href="https://github.com/TechFunWay/sqlite-manage"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-sqlite-manage.png" alt="SQLite 管理工具" /></a></td>
-  </tr>
-  <tr>
     <td width="50%"><b>记事本</b> —— 富文本写作与标签管理<br /><a href="https://github.com/TechFunWay/notepad"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-notepad.jpg" alt="记事本" /></a></td>
-    <td width="50%"><b>备忘录</b> —— 文件夹归类与暗色模式<br /><a href="https://github.com/TechFunWay/memo"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-memo.png" alt="备忘录" /></a></td>
   </tr>
   <tr>
+    <td width="50%"><b>备忘录</b> —— 文件夹归类与暗色模式<br /><a href="https://github.com/TechFunWay/memo"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-memo.png" alt="备忘录" /></a></td>
     <td width="50%"><b>提醒事项</b> —— 清单管理与多渠道通知<br /><a href="https://github.com/TechFunWay/reminders"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-reminders.jpg" alt="提醒事项" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><b>账单</b> —— 多人共享记账与分摊结算<br /><a href="https://github.com/TechFunWay/bill"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-bill.jpg" alt="账单" /></a></td>
     <td width="50%"><b>方块游戏机</b> —— 49 款小游戏的网页掌机<br /><a href="https://github.com/TechFunWay/brick-game"><img src="https://raw.githubusercontent.com/TechFunWay/.github/main/profile/assets/app-brick-game.jpg" alt="方块游戏机" /></a></td>
   </tr>
   <tr>
@@ -132,8 +133,8 @@
 | 工记 | ✅ | ✅ | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/worklog) |
 | 租房管理 | ✅ | ✅ | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/rental) |
 | 合同管家 | ✅ | ✅ | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/contract) |
-| 用药管理 | ✅ | — | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/medcare) |
 | 搜集通 | ✅ | — | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/collect) |
+| 用药管理 | ✅ | — | ✅ | ✅ | [查看](https://techfunway.wycto.cn/fnapp/medcare) |
 | DSH NAS | ✅ | — | — | — | [查看](https://techfunway.wycto.cn/fnapp/dsh-nas) |
 
 - 「—」表示该渠道暂未发布：**DSH NAS** 目前只提供飞牛 fnOS 安装包，代码仓库尚未公开；搜集通的 Docker 镜像尚未推送 Docker Hub（Release 里有可 `docker load` 的多平台 OCI 归档）；**部分早期应用**（网址收藏夹、彩彩助手、SQLite 管理工具、备忘录、提醒事项、方块游戏机）已有 GitHub Release，Gitee 发行版还在陆续补齐。
@@ -157,7 +158,7 @@ docker compose up -d
 ```
 
 - 数据一律落在挂载目录（默认 SQLite 单文件），备份即拷贝，恢复支持上传本地备份文件；
-- 端口在 `8900`–`8913` 家族内逐应用分配，各应用 README 与介绍页都标注了默认端口。
+- 端口从 `8901` 起在 `89xx` 家族内逐应用分配（DSH NAS 用家族外的 `9001`），各应用 README 与介绍页都标注了默认端口；本页清单即按端口排序。
 
 ## 生态与架构
 
